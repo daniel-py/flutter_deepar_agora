@@ -1,0 +1,16 @@
+name: flutter_deepar_agora_example
+description: Demonstrates the flutter_deepar_agora plugin.
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_deepar_agora:
+    path: ../
+  agora_rtc_engine: ^6.0.0
+
+flutter:
+  uses-material-design: true
