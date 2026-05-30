@@ -13,7 +13,5 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  # For local development, use path. For publishing, change to: flutter_deepar: ^0.1.0
-  flutter_deepar:
-    path: ../flutter_deepar
+  flutter_deepar: ^0.1.0
   agora_rtc_engine: ^6.0.0
