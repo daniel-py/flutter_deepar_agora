@@ -52,7 +52,7 @@ packages:
       path: "../flutter_deepar"
       relative: true
     source: path
-    version: "0.1.0"
+    version: "0.1.5"
   flutter_web_plugins:
     dependency: transitive
     description: flutter

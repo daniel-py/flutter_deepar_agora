@@ -5,13 +5,20 @@
   "packages": [
     {
       "name": "flutter_deepar_agora",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "dependencies": [
         "agora_rtc_engine",
         "flutter",
         "flutter_deepar"
       ],
       "devDependencies": []
+    },
+    {
+      "name": "flutter_deepar",
+      "version": "0.1.5",
+      "dependencies": [
+        "flutter"
+      ]
     },
     {
       "name": "agora_rtc_engine",
@@ -26,13 +33,6 @@
         "json_annotation",
         "meta",
         "web"
-      ]
-    },
-    {
-      "name": "flutter_deepar",
-      "version": "0.1.0",
-      "dependencies": [
-        "flutter"
       ]
     },
     {

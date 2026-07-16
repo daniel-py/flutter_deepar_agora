@@ -2,7 +2,7 @@ name: flutter_deepar_agora
 description: >
   Bridge plugin that pipes DeepAR AR-processed frames directly into Agora RTC
   as an external video source. One-liner integration for AR filters in live streams.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/daniel-py/flutter_deepar_agora
 repository: https://github.com/daniel-py/flutter_deepar_agora
 
@@ -13,5 +13,5 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_deepar: ^0.1.0
+  flutter_deepar: ^0.1.5
   agora_rtc_engine: ^6.0.0
